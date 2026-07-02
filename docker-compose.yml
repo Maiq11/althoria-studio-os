@@ -1,0 +1,25 @@
+# Local development orchestration for the web and api apps.
+#
+# The Supabase local stack is intentionally NOT included here — it is managed
+# independently via the Supabase CLI (`supabase start`, run from supabase/),
+# which owns its own Docker containers. Mixing the two would cause conflicts.
+services:
+  web:
+    build:
+      context: .
+      dockerfile: apps/web/Dockerfile
+    ports:
+      - "3000:3000"
+    env_file:
+      - apps/web/.env.example
+    depends_on:
+      - api
+
+  api:
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+    ports:
+      - "8000:8000"
+    env_file:
+      - apps/api/.env.example
