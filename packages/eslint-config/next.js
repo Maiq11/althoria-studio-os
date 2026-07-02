@@ -8,8 +8,8 @@ const compat = new FlatCompat({
 
 /** @type {import('eslint').Linter.Config[]} */
 export const nextConfig = [
-  ...baseConfig,
   ...compat.extends("next/core-web-vitals"),
+  ...baseConfig,
 ];
 
 export default nextConfig;

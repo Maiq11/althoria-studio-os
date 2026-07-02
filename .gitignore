@@ -9,6 +9,7 @@ out/
 # --- Next.js ---
 .next/
 next-env.d.ts
+*.tsbuildinfo
 
 # --- Python / uv ---
 __pycache__/

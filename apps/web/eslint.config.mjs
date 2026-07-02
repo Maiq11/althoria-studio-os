@@ -4,7 +4,7 @@ import { nextConfig } from "@althoria/eslint-config/next.js";
 const config = [
   ...nextConfig,
   {
-    ignores: [".next/**", "node_modules/**"],
+    ignores: [".next/**", "node_modules/**", "next-env.d.ts"],
   },
 ];
 
